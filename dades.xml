@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<imdb>
+  <produccio id="P001">
+    <titolObra>Blade Runner 2049</titolObra>
+    <tipusObra>pel·lícula</tipusObra>
+    <anyEstrena>2017</anyEstrena>
+    <genereAudiovisual>Ciència-ficció</genereAudiovisual>
+    <plataformaEmissio>Cinema</plataformaEmissio>
+    <duradaMinuts>164</duradaMinuts>
+    <sinopsiObra>Seqüela de Blade Runner en un futur distòpic.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P002">
+    <titolObra>Stranger Things</titolObra>
+    <tipusObra>sèrie</tipusObra>
+    <anyEstrena>2016</anyEstrena>
+    <genereAudiovisual>Drama / Ciència-ficció</genereAudiovisual>
+    <plataformaEmissio>Netflix</plataformaEmissio>
+    <duradaMinuts>50</duradaMinuts>
+    <sinopsiObra>Grup de nens lluita contra fenòmens paranormals al seu poble.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P003">
+    <titolObra>Joker</titolObra>
+    <tipusObra>pel·lícula</tipusObra>
+    <anyEstrena>2019</anyEstrena>
+    <genereAudiovisual>Drama / Thriller</genereAudiovisual>
+    <plataformaEmissio>Cinema</plataformaEmissio>
+    <duradaMinuts>122</duradaMinuts>
+    <sinopsiObra>Origen del famós villà del còmic de Batman.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P004">
+    <titolObra>Avengers: Endgame</titolObra>
+    <tipusObra>pel·lícula</tipusObra>
+    <anyEstrena>2019</anyEstrena>
+    <genereAudiovisual>Acció / Superherois</genereAudiovisual>
+    <plataformaEmissio>Cinema</plataformaEmissio>
+    <duradaMinuts>181</duradaMinuts>
+    <sinopsiObra>Els Avengers lluiten per revertir els efectes del Thanòs.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P005">
+    <titolObra>The Mandalorian</titolObra>
+    <tipusObra>sèrie</tipusObra>
+    <anyEstrena>2019</anyEstrena>
+    <genereAudiovisual>Acció / Ciència-ficció</genereAudiovisual>
+    <plataformaEmissio>Disney+</plataformaEmissio>
+    <duradaMinuts>40</duradaMinuts>
+    <sinopsiObra>Un caçador de recompenses solitari en el món de Star Wars protegeix un nen misteriós.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P006">
+    <titolObra>Breaking Bad</titolObra>
+    <tipusObra>sèrie</tipusObra>
+    <anyEstrena>2008</anyEstrena>
+    <genereAudiovisual>Drama / Crim</genereAudiovisual>
+    <plataformaEmissio>Netflix</plataformaEmissio>
+    <duradaMinuts>47</duradaMinuts>
+    <sinopsiObra>Un professor de química es converteix en fabricant de drogues per assegurar el futur de la seva família.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P007">
+    <titolObra>Inception</titolObra>
+    <tipusObra>pel·lícula</tipusObra>
+    <anyEstrena>2010</anyEstrena>
+    <genereAudiovisual>Ciència-ficció / Thriller</genereAudiovisual>
+    <plataformaEmissio>Cinema</plataformaEmissio>
+    <duradaMinuts>148</duradaMinuts>
+    <sinopsiObra>Un lladre roba secrets infiltrant-se als somnis de les seves víctimes.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P008">
+    <titolObra>Friends</titolObra>
+    <tipusObra>sèrie</tipusObra>
+    <anyEstrena>1994</anyEstrena>
+    <genereAudiovisual>Comèdia</genereAudiovisual>
+    <plataformaEmissio>HBO Max</plataformaEmissio>
+    <duradaMinuts>22</duradaMinuts>
+    <sinopsiObra>Les vides i relacions d’un grup d’amics a Nova York.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P009">
+    <titolObra>Avatar: The Way of Water</titolObra>
+    <tipusObra>pel·lícula</tipusObra>
+    <anyEstrena>2022</anyEstrena>
+    <genereAudiovisual>Ciència-ficció / Aventures</genereAudiovisual>
+    <plataformaEmissio>Cinema</plataformaEmissio>
+    <duradaMinuts>192</duradaMinuts>
+    <sinopsiObra>Continuació de la història d’Avatar, amb els habitants de Pandora explorant el seu planeta.</sinopsiObra>
+  </produccio>
+
+  <produccio id="P010">
+    <titolObra>The Witcher</titolObra>
+    <tipusObra>sèrie</tipusObra>
+    <anyEstrena>2019</anyEstrena>
+    <genereAudiovisual>Fantasy / Acció</genereAudiovisual>
+    <plataformaEmissio>Netflix</plataformaEmissio>
+    <duradaMinuts>60</duradaMinuts>
+    <sinopsiObra>Geralt de Rivia, un caçador de monstres, intenta sobreviure en un món perillós ple de criatures màgiques.</sinopsiObra>
+  </produccio>
+</imdb>

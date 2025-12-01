@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Catàleg Geek (XML + JavaScript)</title>
+  <link rel="stylesheet" href="estils-js.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nabla&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="capçalera-caixa">
+    <h1>Catàleg Geek</h1>
+    <p>Grup 2: catàleg pel·lícules</p>
+  </div>
+</header>
+
+
+  <main>
+    <p id="missatge-error" class="error"></p>
+
+    <table id="taula-produccions">
+      <thead>
+        <tr>
+          <th>Codi</th>
+          <th>Títol obra</th>
+          <th>Tipus obra</th>
+          <th>Any estrena</th>
+          <th>Gènere audiovisual</th>
+          <th>Plataforma emissió</th>
+          <th>Durada (minuts)</th>
+          <th>Sinopsi</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="carrega-xml.js"></script>
+</body>
+</html>
